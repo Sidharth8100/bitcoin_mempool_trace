@@ -1,0 +1,1 @@
+A small experimental tool to realize hwo the mempool of bitcoin works and how bitcoin transactin move from the mempool to the blocks and than to the blockchain ledger, and what determines the precedence of these inclusions.
